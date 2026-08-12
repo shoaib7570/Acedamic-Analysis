@@ -1,0 +1,6 @@
+{
+  "name": "Student Academic & Scholarship Intelligence Engine",
+  "description": "Data mining, predictive analytics, academic performance tracking, project management, exam prep scheduling, and scholarship recommendation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
